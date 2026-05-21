@@ -1,0 +1,30 @@
+C:\temp\logiModDevRoot\TemplatesMod\obj\Debug\PresetMod.csproj.AssemblyReference.cache
+C:\temp\logiModDevRoot\TemplatesMod\obj\Debug\PresetMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\temp\logiModDevRoot\TemplatesMod\obj\Debug\PresetMod.AssemblyInfoInputs.cache
+C:\temp\logiModDevRoot\TemplatesMod\obj\Debug\PresetMod.AssemblyInfo.cs
+C:\temp\logiModDevRoot\TemplatesMod\obj\Debug\PresetMod.csproj.CoreCompileInputs.cache
+C:\Programs\Steam\steamapps\common\Solar Expanse\BepInEx\plugins\presetmod\PresetMod.dll
+C:\Programs\Steam\steamapps\common\Solar Expanse\BepInEx\plugins\presetmod\PresetMod.pdb
+C:\temp\logiModDevRoot\TemplatesMod\obj\Debug\PresetMod.dll
+C:\temp\logiModDevRoot\TemplatesMod\obj\Debug\PresetMod.pdb
+C:\temp\logiModDevRoot\PresetsMod\obj\Debug\PresetMod.csproj.AssemblyReference.cache
+C:\temp\logiModDevRoot\PresetsMod\obj\Debug\PresetMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\temp\logiModDevRoot\PresetsMod\obj\Debug\PresetMod.AssemblyInfoInputs.cache
+C:\temp\logiModDevRoot\PresetsMod\obj\Debug\PresetMod.AssemblyInfo.cs
+C:\temp\logiModDevRoot\PresetsMod\obj\Debug\PresetMod.csproj.CoreCompileInputs.cache
+C:\temp\logiModDevRoot\PresetsMod\obj\Debug\PresetMod.dll
+C:\temp\logiModDevRoot\PresetsMod\obj\Debug\PresetMod.pdb
+C:\temp\logiModDevRoot\PresetMod\obj\Debug\PresetMod.csproj.AssemblyReference.cache
+C:\temp\logiModDevRoot\PresetMod\obj\Debug\PresetMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\temp\logiModDevRoot\PresetMod\obj\Debug\PresetMod.AssemblyInfoInputs.cache
+C:\temp\logiModDevRoot\PresetMod\obj\Debug\PresetMod.AssemblyInfo.cs
+C:\temp\logiModDevRoot\PresetMod\obj\Debug\PresetMod.csproj.CoreCompileInputs.cache
+C:\temp\logiModDevRoot\PresetMod\obj\Debug\PresetMod.dll
+C:\temp\logiModDevRoot\PresetMod\obj\Debug\PresetMod.pdb
+C:\temp\logiModDevRoot\PresetMod\source\obj\Debug\PresetMod.csproj.AssemblyReference.cache
+C:\temp\logiModDevRoot\PresetMod\source\obj\Debug\PresetMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\temp\logiModDevRoot\PresetMod\source\obj\Debug\PresetMod.AssemblyInfoInputs.cache
+C:\temp\logiModDevRoot\PresetMod\source\obj\Debug\PresetMod.AssemblyInfo.cs
+C:\temp\logiModDevRoot\PresetMod\source\obj\Debug\PresetMod.csproj.CoreCompileInputs.cache
+C:\temp\logiModDevRoot\PresetMod\source\obj\Debug\PresetMod.dll
+C:\temp\logiModDevRoot\PresetMod\source\obj\Debug\PresetMod.pdb
