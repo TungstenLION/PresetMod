@@ -23,8 +23,8 @@ A [BepInEx](https://github.com/BepInEx/BepInEx) mod for the game **Solar Expanse
 ## Installation
 
 1. Install [BepInEx 5.x](https://github.com/BepInEx/BepInEx) for Solar Expanse.
-2. Download the latest `PresetMod.dll` from [Releases](https://github.com/yourusername/preset-mod/releases).
-3. Place it in `BepInEx/plugins/presetmod/PresetMod.dll`.
+2. Download zip archive from releases.
+3. Place presetmod in `BepInEx/plugins/`.
 4. Launch the game. Open the mission planner (PlanMissionWindow) and navigate to the Cargo tab.
 
 ## How It Works
